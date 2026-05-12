@@ -1,0 +1,1126 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+}
+li{
+    list-style: none;
+}
+/* -------------------------------------------------------HEADER */
+header{
+    /* padding-right: 5vw; */
+    position: relative;
+    overflow: hidden;
+}
+    /* -----------------------------------HEADER UP ET DOWN */
+    .header-up-down-box{
+        position: fixed;
+        z-index: 10;
+        width: 100%;
+    }
+    .header-up{
+        position: relative;
+        z-index: 10;
+        background-color: yellow;
+        display: flex;
+        justify-content: flex-end;align-items: center;
+        gap: 20vw;
+        padding: .5vw 0vw;
+        padding-right: 3.5vw;
+        
+    }
+        .header-up span{
+            font-size: 1.25vw;
+            /* background-color: aqua; */
+        }
+            .nav-up-icon-info{
+                color: white;
+                text-shadow: .15vw -.10vw .15vw black;
+            }
+        .header-up-link{
+            font-size: 1.25vw;
+        }
+            .header-up-link span{
+                margin-left: 1.5vw;
+            }
+                .header-up-link span a{
+                    color: rgb(112, 112, 204);
+                    
+                }
+                .header-up-link span:hover a{
+                    display: inline-block;
+                    animation: header-up-link-scale 1s infinite linear;
+                }
+                @keyframes header-up-link-scale{
+                    form{
+                        transform: scale(1);
+                    }
+                    to{
+                        transform: scale(0);
+                    }
+                }
+
+    .header-down{
+        position: relative;
+        z-index: 10;
+        display: flex;
+        align-items: center;
+        gap: 2.5vw;
+        /* padding: 1vw 0vw; */
+        box-shadow: -0vw 0.25vw 0.5vw rgba(0, 0, 0, 0.364);
+    }
+        .logo{
+            text-align: center;
+            font-size: 2.5vw;
+            color: red;
+            text-shadow:  1px 3px .10vw white,1.5px 3.5px 1.5vw rgb(255, 89, 47),1.5px 3.5px 1.5vw greenyellow;
+            animation: logo-rotation 2.5s infinite linear;
+            flex: 1;
+        }
+        .header-down nav{
+            flex: 3;
+            /* background-color: yellow; */
+            display: flex;
+            justify-content: space-between;
+            font-size: 1.25vw;
+            align-items: center;
+        }
+            .header-down nav .home-icon{
+                font-size: 2.25vw;
+            }
+                .header-down nav .home-icon a{
+                    color: rgb(186, 169, 169);
+                }
+
+            .header-down nav a{
+                color: white;
+                text-shadow: -1.25px 0px 0vw rgb(235, 235, 46),-2.25px 0px 0vw rgb(0, 0, 0),-2.25px 1px 0vw rgb(0, 0, 0); 
+                padding: 1.5vw 2vw;
+            }
+            .header-down nav .page-link-clip{
+                color: white;
+                text-shadow: -1.25px 0px 0vw rgb(235, 235, 46),-2.25px 0px 0vw rgb(0, 0, 0),-2.25px 1px 0vw rgb(0, 0, 0);
+                padding: 1.5vw 2vw;
+                font-size: 1.25vw;
+                cursor: pointer;
+                position: relative;
+                /* background-color: brown; */
+            }
+                .page-link-clip .clip{
+                    padding: 1.5vw 2vw;
+                    font-size: 1.25vw;
+                }
+                .page-link-clip .clip:hover{
+                    background-color: rgba(188, 180, 180, 0.805);
+                }
+                .page-link-clip .list-clip{
+                    position: absolute;
+                    text-align: center;
+                    line-height: 3.5vw;
+                    left: .5vw;top: 5vw;
+                    z-index: 15;
+                    display: none;
+                }
+                    .list-clip li{
+                        width: 10vw;
+                    }
+                    /* ----- */
+                    .list-clip .slow:hover .slow-list-clip{
+                        display: block;
+                    }
+                    .list-clip .dance:hover .dance-list-clip{
+                        display: block;
+                    }
+                    .list-clip .variete:hover .variete-list-clip{
+                        display: block;
+                    }
+                        /* ------------LISTE DES LI CONTENANT SLOWS DANCE ET VARIETE*/
+                        .slow{
+                            position: relative;
+                            /* background-color: blueviolet; */
+                        }
+                            .slow-list-clip{
+                                position: absolute;
+                                top: 0;left:8vw;
+                                display: none;
+                            }
+                                .slow-list-clip a:hover{
+                                    background-color: rgba(188, 180, 180, 0.805);
+                                    color: yellow;
+                                }
+                        /* ------------------------------------------------------------ */
+                        .dance{
+                            position: relative;
+                            /* background-color: blueviolet; */
+                        }
+                            .dance-list-clip{
+                                position: absolute;
+                                top: 0;left:9vw;
+                                display: none;
+                            }
+                                .dance-list-clip a:hover{
+                                    background-color: rgba(188, 180, 180, 0.805);
+                                    color: yellow;
+                                }
+                        /* ------------------------------------------------------------ */
+                        .variete{
+                            position: relative;
+                            /* background-color: blueviolet; */
+                        }
+                            .variete-list-clip{
+                                position: absolute;
+                                top: 0;left:9vw;
+                                display: none;
+                            }
+                                .variete-list-clip a:hover{
+                                    background-color: rgba(188, 180, 180, 0.805);
+                                    color: yellow;
+                                }
+            .header-down nav .page-link:hover{
+                background-color: rgba(188, 180, 180, 0.805);
+            }
+            .page-link-clip:hover .list-clip{
+                display: block;
+            }
+                /* ------------HOVER SUR LES SUR SLOWS DANCE ET VARIETE */
+                .page-link-clip ul li:hover .item{
+                    background-color: rgba(188, 180, 180, 0.805);
+                    color: yellow;
+                }
+        .header-down form{
+            flex: 1;
+            /* background-color: brown; */
+            /* position: relative; */
+            text-align: right;
+            padding-right:.25vw;
+        }
+            .header-down form input{
+                font-size: .85vw;
+                outline: none;
+                border-radius: .75vw;
+                padding: .35vw;
+                border: none;
+                width: 7.5vw;
+                transition: .35s linear;
+                border: .05vw solid black;
+                /* background-color: transparent; */
+            }
+            .header-down form input:focus{
+                width: 12vw;
+                /* border: .5vw yellow dashed; */
+                /* border-style: dashed ; */
+            }
+            .header-down form button{
+                position: relative;
+                cursor: pointer;
+                border: none;
+                left: -2.5vw;top: .15vw;
+                background-color: white;
+                font-size: 1.25vw;
+            }
+        /* -------------------------------HEADER UP ET DOWN ANIMATION */
+        @keyframes logo-rotation{
+            0%{
+                transform: rotateY(0deg);
+            }
+            100%{
+                transform: rotateY(360deg);
+            }
+        }
+    /* ----------------------------------HEADER CONTENT */
+    .header-content{
+        /* background-color: brown; */
+        position: relative;
+        top: -8.5vw;
+        display: flex;
+        height: 41vw;
+    }
+        /* -------------------------------HEADER CONTENT LEFT */
+        .header-content-left{
+            flex: 1;
+            height: 50vw;
+            position: relative;
+            /* top: -5vw; */
+            /* left: -2.5vw; */
+            text-align: center;
+            padding: 10vw 0vw;
+        }
+            .content-left-mask{
+                width: 400%;
+                height: 100%;
+                position: relative;
+                left: -304%;
+                transform: skewX(-15deg);
+                /* transition: 0s; */
+                margin: auto;
+                /* display: flex; */
+                /* background-color: rgb(91, 83, 75); */
+                overflow: hidden;
+            }
+                .content-kisaka{
+                    transform: skew(15deg);
+                    width: 100%;
+                    display: flex;
+                    animation: kiasaka-left 10s infinite linear ;
+                }
+                    .mon-texte{
+                        flex: 1;
+                    }
+                    .header-content-left h3{
+                        font-size: 2.75vw;
+                        color: yellow;
+                        margin-top: 10.5vw;
+                        margin-bottom: 2vw;
+                    }
+                    .header-content-left p{
+                        text-align: justify;
+                        position: relative;
+                        left: 5.75vw;
+                        /* background-color: blue; */
+                        font-size: 1.15vw;
+                        width: 75%;
+                        line-height: 1.85vw;
+                    }
+                .content-left-voile{
+                    position: absolute;
+                    top: 0;left: -8.6vw;
+                    width: 120%;height: 100%;
+                    background-color:rgba(0, 0, 0, 0.31);
+                    z-index: 2;
+                    /* opacity: 0.75; */
+                    transform: skewX(-15deg);
+                }
+                /* -----------------------HEADER CONTENT LEFT ANIMATION */
+                @keyframes kiasaka-left{
+                    0%{
+                        transform: translateX(0%) skew(15deg);
+                    }
+                    12%{
+                        transform: translateX(0%) skew(15deg);
+                    }
+                    24%{
+                        transform: translateX(25%) skew(15deg);
+                    }
+                    36%{
+                        transform: translateX(25%) skew(15deg);
+                    }
+                    48%{
+                        transform: translateX(50%) skew(15deg);
+                    }
+                    60%{
+                        transform: translateX(50%) skew(15deg);
+                    }
+                    72%{
+                        transform: translateX(75%) skew(15deg);
+                    }
+                    84%{
+                        transform: translateX(75%) skew(15deg);
+                    }
+                    96%{
+                        transform: translateX(100%) skew(15deg);
+                    }
+                    96.01%{
+                        transform: translateX(-125%);
+                    }
+                    100%{
+                        transform: translateX(-125%);
+                    }
+                }
+        /* -------------------------------HEADER CONTENT RIGHT */
+        .header-content-right{
+            flex: 1.75;
+            height: 50vw;
+            display: flex; flex-direction: column;
+            align-items: center;justify-content: center;
+            /* background-color: blueviolet; */
+        }
+            .header-content-right h2{
+                margin-top:20vw;
+                font-size: 3.5vw;
+                color: red;
+                margin-bottom: 2.5vw;
+            }
+                .header-content-right h2 span{
+                    color: white;
+                }
+            .header-content-right p{
+                font-size: 3vw;
+                margin-bottom: 3.5vw;
+                position: relative;
+                cursor: pointer;
+                z-index: 10;
+            }
+                .header-content-right p span{
+                    display: inline-block;
+                    text-shadow:  1px 3px .5vw white,1.5px 3.5px 1.5vw greenyellow,1.5px 3.5px 1.5vw greenyellow;
+                }
+                .header-content-right p span:nth-child(1){
+                    animation: rotation-scale-texte 3s infinite linear;
+                }
+                .header-content-right p span:nth-child(2){
+                    animation: rotation-scale-texte 3s infinite linear;
+                    animation-delay: .35s;
+                }
+                .header-content-right p span:nth-child(3){
+                    animation: rotation-scale-texte 3s infinite linear;
+                    animation-delay: .65s;
+                }
+                .header-content-right p span:nth-child(4){
+                    animation: rotation-scale-texte 3s infinite linear;
+                    animation-delay: .95s;
+                }
+                .header-content-right p span:nth-child(5){
+                    animation: rotation-scale-texte 3s infinite linear;
+                    animation-delay: 1.25s;
+                }
+                .header-content-right p span:nth-child(6){
+                    animation: rotation-scale-texte 3s infinite linear;
+                    animation-delay: 1.65s;
+                }
+
+                .header-content-right a{
+                    color: white;
+                    padding: 1vw 2vw;
+                    border: .25vw solid olive;
+                    border-radius: 1vw;
+                    font-size: 1.25vw;
+                    position: relative;
+                }
+                    .header-content-right a::before{
+                        content: "";
+                        width: 100%;height:0%;
+                        background-color: white;
+                        opacity: 0;
+                        border-radius:.75vw;
+                        position: absolute;
+                        top: 50%;left: 0;
+                        z-index: -1;
+                        transition: .35s;
+                    }
+                .header-content-right a:hover{
+                   color: rgb(238, 32, 32);
+                   z-index: 10;
+                }
+                    .header-content-right a:hover::before{
+                        height: 100%;
+                        opacity: 1;
+                        top:0% ;
+                    }
+            /* ANIMATION TEXTE CONTENT RIGHT */
+            @keyframes rotation-scale-texte{
+                0%{
+                    transform: scale(0) rotate(0deg);
+                }
+                100%{
+                    transform: scale(1) rotate(360deg);
+                }
+            }
+            .header-content-right p:hover span{
+                animation-play-state: paused;
+            }
+    /* -----------------------------------------SLIDER IMAGE DE HEADER */
+    .header-images-slider{
+        position: absolute;
+        display: flex;
+        height: 100%;
+        top: 0;left: 0;
+        z-index: -1;
+        animation: kisaka-image 10s infinite linear;
+    }
+        .img{
+            width: 100%;height: 100%;
+        }
+            .img-slider-image{
+                width: 100vw;height:100%;
+                object-fit: fill;
+            }
+            .voile-img{
+                width: 100%;height: 100%;
+                position: absolute;
+                top: 0;left: 0;
+                z-index: 1;
+                background-color: rgba(6, 6, 6, 0.123);
+            }
+            /* -------------------ANIMATION IMAGE SLIDER */
+            @keyframes kisaka-image{
+                0%{
+                    transform: translateX(0%);
+                }
+                15%{
+                    transform: translateX(0%);
+                }
+                30%{
+                    transform: translateX(-25%);
+                }
+                45%{
+                    transform: translateX(-25%);
+                }
+                60%{
+                    transform: translateX(-50%);
+                }
+                75%{
+                    transform: translateX(-50%);
+                }
+                90%{
+                    transform: translateX(-75%);
+                }
+                99.97%{
+                    transform: translateX(-75%);
+                }
+                99.98%{
+                    transform: translateX(-100%);
+                }
+                99.99%{
+                    transform: translateX(100%);
+                }
+                100%{
+                    transform: translateX(100%);
+                }
+            }
+/* ----------------------------------------SECTION VIDEO */
+#video{
+    padding: 0vw 0vw;
+    background-color: black;
+    /* max-height: 10vw; */
+    max-height: 76.5vw;
+}
+    #video h2{
+        font-size: 2.5vw;
+        text-align: center;
+        padding: 4.5vw 0vw;
+        color: white;
+    }
+        #video h2 .car-icon-left,.car-icon-right{
+            color: red;
+            font-size: 2.5vw;
+            display: inline-block;
+            position: relative;
+        }
+        /* -----------------POUR SECTION VIDEO GASY PAGE Slow-gasy-html */
+        #video-gasy-vazah h2 .car-icon-left,.car-icon-right{
+            color: red;
+            font-size: 2.5vw;
+            display: inline-block;
+            position: relative;
+        }
+            /* .car-icon-left{
+                left: -30.5vw;
+            }
+            .car-icon-right{
+                left: 30.5vw;
+               
+            }
+            @keyframes car-left-anim{
+
+            }
+            @keyframes car-right-anim{
+
+            } */
+
+    .video-box{
+        /* position: relative; */
+        width: 100%;
+    }
+        /* ----------------------positionnement des differents div-box par ligne contenant les video */
+        .video-box-item{
+            display: flex;
+            gap: 1.5vw;
+            width: 100%;
+            /* position: absolute; */
+            padding: 0vw 5vw;
+            max-height: 32vw;
+        }
+        .video-box .video-box-item:nth-child(2){
+            top: 30vw;
+        }
+            .vid-item{
+                flex: 1;
+                height: 22vw;
+                padding-top: 1vw;
+                border: 1vw solid rgb(234, 213, 213);
+                border-style: groove;
+                overflow: hidden;
+                transition: .5s linear;
+                margin-bottom: 10vw;
+            }
+                .vid-item h3{
+                    color: white;
+                    font-size: 2.5vw;
+                    text-align: center;
+                    margin-bottom: 1.5vw;
+                }
+                .video{
+                    width: 100%;height:15vw;
+                    /* padding-top: 1.5vw; */
+                }
+                    .video video{
+                        width: 100%;height: 100%;
+                    }
+                .video-sociaux-link{
+                    background-color: white;
+                    text-align: center;
+                    display: flex;
+                    padding: 1.5vw;
+                    /* display: none; */
+                }
+                    .video-sociaux-link div{
+                        width: 3.5vw;height: 3.5vw;
+                        /* background-color: yellowgreen; */
+                        position: relative;
+                        
+                    }
+                        .video-sociaux-link div img{
+                            width: 100%;height: 100%;
+                            position: absolute;
+                            top: 0;left: 0;
+                            backface-visibility: hidden;
+                            transition: .5s linear;
+                        }
+                        .video-sociaux-link div span{
+                            position: absolute;
+                            border-radius: .25vw;
+                            top: .35vw;left:.5vw;
+                            padding: .25vw;
+                            backface-visibility: hidden;
+                            background-color:black;
+                            transform: rotateY(180deg);
+                            transition: .5s linear;
+                        }
+                            .video-sociaux-link div span a{
+                                color: white;
+                                font-size: 2vw;
+                            }
+        /* -----------------ANIMATION ET HOVER SECTION VIDEO */
+        .vid-item:hover{
+            height: 28.5vw;
+        }
+                .video-sociaux-link div:hover > img{
+                    transform: rotateY(-180deg);
+                }
+
+                .video-sociaux-link div:hover > span{
+                    transform: rotateY(0deg);
+                }
+/* ----------------------------------------SECTION CONTACT */
+#contact{
+    padding: 5vw 15vw;
+    background-image: url(../images/appalachian_mountains_usa-wallpaper-2560x1440.jpg);
+    background-size: cover;
+    background-position: 0vw -20vw;
+    background-repeat: no-repeat;
+    position: relative;
+}
+    #contact h3{
+        font-size: 2.75vw;
+        color: white;
+        position: relative;
+        z-index: 2;
+        text-align: center;
+        margin-bottom: 1vw;
+    }
+    #contact p{
+        font-size: 7.5vw;
+        position: relative;
+        z-index: 2;
+        font-weight: bolder;
+        text-align: center;
+        color: rgb(89, 80, 80);
+    }
+        /* -------------------- ANIMATION SECTION CONTACT*/
+        #contact p span:nth-child(1){
+            animation: num-mirehitra-1 1.5s infinite linear;
+        }
+            @keyframes num-mirehitra-1{
+                0%{
+                    color: rgb(89, 80, 80);
+                }
+                5%{
+                    color: greenyellow;
+                    text-shadow: 0 0 .15vw goldenrod;
+                }
+                5.1%{
+                    color: rgb(89, 80, 80);
+                }
+            }
+        #contact p span:nth-child(2){
+            animation: num-mirehitra-2 1.5s infinite linear;
+        }
+            @keyframes num-mirehitra-2{
+                /* 0%{
+                    color: rgb(89, 80, 80);
+                } */
+                5%{
+                    color: rgb(89, 80, 80);
+                }
+                10%{
+                    color: greenyellow;
+                    text-shadow: 0 0 .15vw goldenrod;
+                }
+                10.1%{
+                    color: rgb(89, 80, 80);
+                }
+            }
+        #contact p span:nth-child(3){
+            animation: num-mirehitra-3 1.5s infinite linear;
+        }
+            @keyframes num-mirehitra-3{
+
+                10%{
+                    color: rgb(89, 80, 80);
+                }
+                15%{
+                    color: greenyellow;
+                    text-shadow: 0 0 .15vw goldenrod;
+                }
+                15.1%{
+                    color: rgb(89, 80, 80);
+                }
+            }
+        #contact p span:nth-child(4){
+           animation: num-mirehitra-4 1.5s infinite linear;
+        }
+            @keyframes num-mirehitra-4{
+
+                15%{
+                    color: rgb(89, 80, 80);
+                }
+                20%{
+                    color: greenyellow;
+                    text-shadow: 0 0 .15vw goldenrod;
+                }
+                20.1%{
+                    color: rgb(89, 80, 80);
+                }
+            }
+        #contact p span:nth-child(5){
+           animation: num-mirehitra-5 1.5s infinite linear;
+        }
+            @keyframes num-mirehitra-5{
+
+                20%{
+                    color: rgb(89, 80, 80);
+                }
+                25%{
+                    color: greenyellow;
+                    text-shadow: 0 0 .15vw goldenrod;
+                }
+                25.1%{
+                    color: rgb(89, 80, 80);
+                }
+            }
+        #contact p span:nth-child(6){
+           animation: num-mirehitra-6 1.5s infinite linear;
+        }
+            @keyframes num-mirehitra-6{
+
+                25%{
+                    color: rgb(89, 80, 80);
+                }
+                30%{
+                    color: greenyellow;
+                    text-shadow: 0 0 .15vw goldenrod;
+                }
+                30.1%{
+                    color: rgb(89, 80, 80);
+                }
+            }
+        #contact p span:nth-child(7){
+           animation: num-mirehitra-7 1.5s infinite linear;
+        }
+            @keyframes num-mirehitra-7{
+
+                30%{
+                    color: rgb(89, 80, 80);
+                }
+                35%{
+                    color: greenyellow;
+                    text-shadow: 0 0 .15vw goldenrod;
+                }
+                35.1%{
+                    color: rgb(89, 80, 80);
+                }
+            }
+        #contact p span:nth-child(8){
+           animation: num-mirehitra-8 1.5s infinite linear;
+        }
+            @keyframes num-mirehitra-8{
+
+                35%{
+                    color: rgb(89, 80, 80);
+                }
+                40%{
+                    color: greenyellow;
+                    text-shadow: 0 0 .15vw goldenrod;
+                }
+                40.1%{
+                    color: rgb(89, 80, 80);
+                }
+            }
+        #contact p span:nth-child(9){
+           animation: num-mirehitra-9 1.5s infinite linear;
+        }
+            @keyframes num-mirehitra-9{
+
+                40%{
+                    color: rgb(89, 80, 80);
+                }
+                45%{
+                    color: greenyellow;
+                    text-shadow: 0 0 .15vw goldenrod;
+                }
+                45.1%{
+                    color: rgb(89, 80, 80);
+                }
+            }
+        #contact p span:nth-child(10){
+           animation: num-mirehitra-10 1.5s infinite linear;
+        }
+            @keyframes num-mirehitra-10{
+
+                45%{
+                    color: rgb(89, 80, 80);
+                }
+                50%{
+                    color: greenyellow;
+                    text-shadow: 0 0 .15vw goldenrod;
+                }
+                50.1%{
+                    color: rgb(89, 80, 80);
+                }
+            }
+        #contact p span:nth-child(11){
+           animation: num-mirehitra-11 1.5s infinite linear;
+        }
+            @keyframes num-mirehitra-11{
+
+                50%{
+                    color: rgb(89, 80, 80);
+                }
+                55%{
+                    color: greenyellow;
+                    text-shadow: 0 0 .15vw goldenrod;
+                }
+                55.1%{
+                    color: rgb(89, 80, 80);
+                }
+            }
+    .contact-voile{
+        position: absolute;
+        top: 0;left: 0;
+        width: 100%;height: 100%;
+        background-color: rgba(0, 0, 0, 0.562);
+    }   
+/* ----------------------------------------SECTION CFOOTER */
+footer{
+    background-color: black;
+}
+    footer h2{
+        color: white;
+        font-size: 5vw;
+        padding: 2vw 0vw;
+        text-align: center; 
+        /* background-clip:inherit; */
+        margin-bottom: 1.5vw;
+    }
+    .footer-content{
+        display: flex;
+        padding: 0vw 10vw;
+        line-height: 3.5vw;
+        margin-bottom: 7.5vw;
+    }
+        .footer-content div{
+            flex: 1;
+        }
+        .footer-content a{
+            color: white;
+            font-size: 1.15vw;
+        }
+        /* --------------HOVER */
+        .footer-content div p a:hover{
+            display: inline-block;
+            transform: rotate(5deg) translateY(.25vw);
+        }
+            .footer-content div h3{
+                font-size: 1.5vw;
+                color: red;
+            }
+            .footer-sociaux{
+                margin-top: .75vw;
+                margin-bottom: .75vw;
+                /* background-color: red; */
+                display: flex;
+            }
+                .footer-sociaux div{
+                    background-color: white;
+                    height: 3vw;max-width:3vw;
+                    display: flex;justify-content: center;align-items: center;
+                    border-radius: 1vw;
+                }
+                    .footer-sociaux div:nth-child(2),.footer-sociaux div:nth-child(3),.footer-sociaux div:nth-child(4),.footer-sociaux div:nth-child(5){
+                        margin-left: 1vw;
+                    }
+                    .footer-sociaux div a{
+                        color: black;
+                        font-size: 1.15vw;
+                    }
+                /* -------------HOVER*/
+                .footer-sociaux div:hover{
+                    background-color: black;
+                    border-radius: 50%;
+                    border: .15vw solid white;
+                }
+                .footer-sociaux div:hover a{
+                    color: white;
+                }
+            .footer-content div h4{
+                font-size: 1.15vw;
+                color: red;
+                margin-bottom: 1.25vw;
+            }
+            .footer-content div form{
+                display: flex;flex-direction: column;
+                align-items: center;
+                gap: 1vw;
+            }
+                .footer-content div form input{
+                    width: 37%;height: 2.35vw;
+                    padding: 0.35vw .5vw;
+                    font-size: .95;
+                    border-radius: 1.25vw;border: .25vw solid red;
+                    transition: .75s;
+                }
+                .footer-content div form input:focus{
+                    background-color: yellow;
+                    width: 50%;
+                    border-style: dashed;
+                    margin-left: -.25vw;
+                }
+                .footer-content div form button{
+                    width: 42.5%;
+                    font-size: 1vw;
+                    padding: .5vw .25vw;
+                    border-radius: .65vw;
+                    background-color: yellow;
+                    border: .15vw solid rgb(255, 253, 253);
+                    cursor: pointer;
+                }
+                /* --------------HOVER */
+                .footer-content div form button:hover{
+                    background-color: white;                    
+                }
+                .footer-content div form button:focus span{
+                    display: inline-block;
+                    animation: button-span-anim 3s linear;
+                }
+                @keyframes button-span-anim{
+                    0%{
+                        transform: translateX(0vw);
+                    }
+                    50%{
+                        transform: translateX(5vw);
+                    }
+                    100%{
+                        transform: translateX(0vw);
+                    }
+                }
+    /*---------------------------------FOOTER WAVES AND WAVES ANIMATIONS  */
+    .footer-waves{
+        overflow: hidden;
+    }
+        
+        .footer-waves-img-1{
+            position: relative;
+            height: 10vw;
+            transform: translateX();
+
+        }
+            .footer-waves-img-1 img{
+                position: absolute;
+                z-index: 4;
+                width: 100%;height: 100%;
+                top: 2vw;
+                animation: vague-1 10s infinite linear;
+            }
+            @keyframes vague-1{
+                0%{
+                    transform: translateX(0%);
+                }
+                99.98%{
+                    transform: translateX(-50%);
+                }
+                100%{
+                    transform: translateX(0%);
+                }
+            }
+            .footer-waves-img-1 img:nth-child(1){
+                left: 50%;
+            }
+            .footer-waves-img-1 img:nth-child(2){
+                opacity: 1;
+                left: -49.947%;
+            }
+            /* ------------------------------------ */
+        .footer-waves-img-2{
+            position: relative;
+            height: 10vw;
+            top: -10vw;
+            margin-bottom: -10vw;
+            transform: translateX();
+
+        }
+            .footer-waves-img-2 img{
+                position: absolute;
+                z-index: 3;
+                width: 100%;height: 100%;
+                animation: vague-2 10s infinite linear;
+            }
+            @keyframes vague-2{
+                0%{
+                    transform: translateX(0%);
+                }
+                99.98%{
+                    transform: translateX(50%);
+                }
+                100%{
+                    transform: translateX(0%);
+                }
+            }
+            .footer-waves-img-2 img:nth-child(1){
+                opacity: .75;
+                left: 50%;
+            }
+            .footer-waves-img-2 img:nth-child(2){
+                opacity: .75;
+                left: -50%;
+            }
+        /* ------------------------------------ */
+        .footer-waves-img-3{
+            position: relative;
+            height: 10vw;
+            top: -10vw;left: -25%;
+            margin-bottom: -10vw;
+            transform: translateX();
+
+        }
+            .footer-waves-img-3 img{
+                position: absolute;
+                z-index: 2;
+                width: 100%;height: 100%;
+                animation: vague-3 10s infinite linear;
+            }
+            @keyframes vague-3{
+                0%{
+                    transform: translateX(0%);
+                }
+                99.98%{
+                    transform: translateX(50%);
+                }
+                100%{
+                    transform: translateX(0%);
+                }
+            }
+            .footer-waves-img-3 img:nth-child(1){
+                opacity: .5;
+                left: 50%;
+            }
+            .footer-waves-img-3 img:nth-child(2){
+                opacity: .5;
+                left: -50%;
+            }
+        /* ------------------------------------ */
+        .footer-waves-img-4{
+            position: relative;
+            height: 10vw;
+            top: -10vw;
+            margin-bottom: -10vw;
+        }
+            .footer-waves-img-4 img{
+                position: absolute;
+                z-index: 1;
+                width: 75%;height: 150%;
+                transform: translateX(15%);
+            }
+/* --------------------------------- PARTIE SECTION VIDEO GASY ET SECTION DANCE VAHINY*/
+#video-gasy-vazah{
+    margin-top: 4.5vw;
+    margin-bottom: 3vw;
+}
+    #video-gasy-vazah h2{
+        font-size: 4.25vw;
+        text-align: center;
+        margin-bottom: 5vw;
+    }
+    .video-gv-box{
+        /* background-color: yellow; */
+        height: 60vw;
+        display: flex;
+        padding: 0vw 1.5vw;
+        gap: 1.5vw;
+    }
+        .gv-left{
+            flex:2;
+            /* background-color: brown; */
+        }
+            .gv-left .video-principal{
+                height: 40vw;
+            }
+                .gv-left .video-principal video{
+                    transform: translateY(-2.45vw);
+                    width: 100%;height: 100%;
+                }
+                .gv-left .chanteur-desc{
+                    transform: translateY(-2vw);
+                }
+                    .gv-left .chanteur-desc h3{
+                        color: red;
+                        font-size: 2.25vw;
+                    }
+                .gv-left p{
+                    font-size: 1.10vw;
+                }
+            .gv-left .comment-lsit{
+                margin-left: 1.5vw;
+            }
+                .comment-item{
+                    margin-bottom: 3vw;
+                }
+                    .comment-item h4{
+                        font-size: 1.65vw;
+                        margin-bottom: 2vw;
+                    }
+                        .comment-item  h4 .rocket{
+                            display: inline-block;
+                            transform: translateY(1vw) translateX(-.5vw);
+                            color:yellowgreen;
+                        }
+                        .comment-item  h4 .auteur{
+                            color: red;
+                        }
+                        .comment-item p{
+                            margin-left: 2vw;
+                        }
+        /* ---------------------------------------------------------------------------------------------------- */
+        .gv-right{
+            flex: 1;
+        }
+            .gv-right .gv-rigth-video:nth-child(1){
+                width: 85%;
+            }
+            .gv-right .gv-rigth-video{
+                height: 14.5vw;width: 62.5%;
+                /* text-align: center; */
+                margin: auto;
+                margin-top: .5vw;
+            }
+                .gv-right .gv-rigth-video video{
+                    width: 100%;height: 100%;
+                }
+/* ---------------------------------------------FOOTER */
+#footer-gv{
+    padding-bottom:1vw;
+}
+
